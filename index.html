@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fabio Romero - IA aplicada, robótica e automação</title>
-    <meta name="description" content="Engenheiro de Computação (UFU), mestrando em robótica e IA. Projetos com problema, solução e resultado medido.">
+    <title>Fabio Romero - Engenheiro de IA</title>
+    <meta name="description" content="Engenheiro de IA, mestre pela UFU com pesquisa em Deep Reinforcement Learning. LLMs, visão computacional, robótica e deploy de modelos.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style> body { font-family: 'Inter', sans-serif; } </style>
@@ -15,11 +15,11 @@
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
             <a href="#topo" class="font-bold text-xl text-slate-100 tracking-tight">FR<span class="text-teal-400">.</span></a>
             <div class="hidden sm:flex space-x-6 text-sm font-medium">
-                <a href="#destaques" class="hover:text-teal-400">Destaques</a>
+                <a href="#destaques" class="hover:text-teal-400">Projetos</a>
+                <a href="#stack" class="hover:text-teal-400">Tecnologias</a>
                 <a href="#publicacoes" class="hover:text-teal-400">Publicações</a>
                 <a href="#experiencia" class="hover:text-teal-400">Experiência</a>
                 <a href="#formacao" class="hover:text-teal-400">Formação</a>
-                <a href="projetos.html" class="hover:text-teal-400">Todos os projetos</a>
             </div>
         </div>
     </nav>
@@ -27,10 +27,10 @@
     <header id="topo" class="min-h-[85vh] flex flex-col justify-center items-center text-center px-4 sm:px-6 lg:px-8 pt-16">
         <div class="max-w-3xl">
             <h1 class="text-5xl sm:text-7xl font-bold text-slate-100 tracking-tight mb-4">Fabio Romero</h1>
-            <h2 class="text-xl sm:text-2xl text-teal-400 font-medium mb-6">Engenheiro de Computação (UFU) · Mestrando em robótica e IA</h2>
+            <h2 class="text-xl sm:text-2xl text-teal-400 font-medium mb-6">Engenheiro de IA · Mestre em Engenharia pela UFU</h2>
             <p class="text-lg text-slate-400 mb-8 max-w-2xl mx-auto leading-relaxed">
-                Levo modelos de IA do experimento à aplicação: <span class="text-slate-200">robótica e controle</span>,
-                <span class="text-slate-200">LLMs aplicados</span> e <span class="text-slate-200">automação de deploy</span>.
+                Construo sistemas de IA do modelo à produção: <span class="text-slate-200">LLMs e agentes</span>,
+                <span class="text-slate-200">Deep Learning e visão computacional</span> e <span class="text-slate-200">deploy com Docker e Kubernetes</span>.
                 Cada projeto abaixo parte de um problema e termina num resultado medido.
             </p>
             <div class="flex flex-wrap justify-center gap-3 mb-12">
@@ -38,7 +38,6 @@
                 <a href="https://github.com/FabioRSJunior" target="_blank" rel="noopener" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition-colors border border-slate-700">GitHub</a>
                 <a href="https://www.linkedin.com/in/fabioromerosjunior/" target="_blank" rel="noopener" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition-colors border border-slate-700">LinkedIn</a>
                 <a href="http://lattes.cnpq.br/3976533093866468" target="_blank" rel="noopener" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition-colors border border-slate-700">Lattes</a>
-                <a href="https://www.kaggle.com/fabiorsjunior" target="_blank" rel="noopener" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition-colors border border-slate-700">Kaggle</a>
             </div>
         </div>
     </header>
@@ -47,49 +46,75 @@
         <h3 class="text-3xl font-bold text-slate-100 mb-10 flex items-center"><span class="bg-teal-400 w-8 h-1 mr-3 rounded-full"></span>Projetos em destaque</h3>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <article class="flex flex-col bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-teal-400 transition-colors">
-                <h4 class="text-xl font-semibold text-slate-100 mb-4">🤖 Robô seguidor de linha: PID × Deep RL</h4>
+                <h4 class="text-xl font-semibold text-slate-100 mb-3">🤖 Robô seguidor de linha: PID × Deep RL</h4>
+                <div class="flex flex-wrap gap-2 mb-4"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Deep RL (TD3)</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">PyTorch</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">ROS 2</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Gazebo</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">OpenCV</span></div>
                 <p class="text-sm text-slate-400 mb-2"><span class="font-semibold text-slate-200">Problema:</span> Controlador clássico ou aprendizado por reforço? Comparação justa num mesmo ambiente de simulação.</p>
                 <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> ROS 2 + Gazebo com visão computacional; PID ajustado contra agente TD3 treinado em PyTorch.</p>
                 <div class="grid grid-cols-2 gap-4 mb-5 p-4 rounded-lg bg-slate-900/60 border border-slate-700/60"><div><div class="text-2xl font-bold text-teal-400">9,5%</div><div class="text-xs text-slate-400">menos erro (MAE)</div></div><div><div class="text-2xl font-bold text-teal-400">9,8%</div><div class="text-xs text-slate-400">menos esforço de controle</div></div></div>
-                <div class="flex flex-wrap gap-2 mb-5"><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">ROS 2</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Gazebo</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">PyTorch</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">OpenCV</span></div>
                 <a href="https://github.com/FabioRSJunior/ros2-line-follower-pid-vs-td3" target="_blank" rel="noopener" class="mt-auto text-sm font-medium text-teal-400 hover:text-teal-300">Ver código e resultados →</a>
             </article>
             <article class="flex flex-col bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-teal-400 transition-colors">
-                <h4 class="text-xl font-semibold text-slate-100 mb-4">🧠 Agente de editais de IA</h4>
+                <h4 class="text-xl font-semibold text-slate-100 mb-3">🧠 Agente de editais de IA</h4>
+                <div class="flex flex-wrap gap-2 mb-4"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">LLM local</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Ollama</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Qwen3</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">JSON Schema</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Web scraping</span></div>
                 <p class="text-sm text-slate-400 mb-2"><span class="font-semibold text-slate-200">Problema:</span> Editais de IA espalhados em dezenas de sites e misturados com concursos e notícias.</p>
-                <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> Busca direcionada + LLM local (Ollama) que classifica cada página e extrai os campos em JSON validado.</p>
+                <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> Busca direcionada + LLM local que classifica cada página e extrai os campos em JSON validado por esquema.</p>
                 <div class="grid grid-cols-2 gap-4 mb-5 p-4 rounded-lg bg-slate-900/60 border border-slate-700/60"><div><div class="text-2xl font-bold text-teal-400">40</div><div class="text-xs text-slate-400">links direcionados (antes: 5 genéricos, nenhum edital de IA)</div></div><div><div class="text-2xl font-bold text-teal-400">100%</div><div class="text-xs text-slate-400">local, sem custo de API</div></div></div>
-                <div class="flex flex-wrap gap-2 mb-5"><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Python</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Ollama</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Qwen3</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">BeautifulSoup</span></div>
                 <a href="https://github.com/FabioRSJunior/agente-editais-ia" target="_blank" rel="noopener" class="mt-auto text-sm font-medium text-teal-400 hover:text-teal-300">Ver código e resultados →</a>
             </article>
             <article class="flex flex-col bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-teal-400 transition-colors">
-                <h4 class="text-xl font-semibold text-slate-100 mb-4">📊 IA clássica na prática</h4>
-                <p class="text-sm text-slate-400 mb-2"><span class="font-semibold text-slate-200">Problema:</span> Sete problemas concretos: rotas, decisões, triagem médica e risco de crédito.</p>
-                <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> Busca, metaheurísticas, lógica fuzzy e aprendizado supervisionado, com bases públicas e sementes fixas.</p>
-                <div class="grid grid-cols-2 gap-4 mb-5 p-4 rounded-lg bg-slate-900/60 border border-slate-700/60"><div><div class="text-2xl font-bold text-teal-400">51,7%</div><div class="text-xs text-slate-400">menor custo de inadimplência</div></div><div><div class="text-2xl font-bold text-teal-400">16,7%</div><div class="text-xs text-slate-400">rotas mais curtas</div></div></div>
-                <div class="flex flex-wrap gap-2 mb-5"><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">scikit-learn</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">pandas</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">scikit-fuzzy</span></div>
-                <a href="https://github.com/FabioRSJunior/portfolio-ia-classica" target="_blank" rel="noopener" class="mt-auto text-sm font-medium text-teal-400 hover:text-teal-300">Ver código e resultados →</a>
-            </article>
-            <article class="flex flex-col bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-teal-400 transition-colors">
-                <h4 class="text-xl font-semibold text-slate-100 mb-4">⚙️ DevOps: do commit ao Kubernetes</h4>
+                <h4 class="text-xl font-semibold text-slate-100 mb-3">⚙️ DevOps: do commit ao Kubernetes</h4>
+                <div class="flex flex-wrap gap-2 mb-4"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Kubernetes</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Docker</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">GitHub Actions</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">FastAPI</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">PostgreSQL</span></div>
                 <p class="text-sm text-slate-400 mb-2"><span class="font-semibold text-slate-200">Problema:</span> Entregas manuais, sujeitas a erro humano e sem rastreabilidade.</p>
                 <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> Pipelines no GitHub Actions com testes, SAST, imagem Docker multi-arquitetura e API + PostgreSQL no Kubernetes.</p>
                 <div class="grid grid-cols-2 gap-4 mb-5 p-4 rounded-lg bg-slate-900/60 border border-slate-700/60"><div><div class="text-2xl font-bold text-teal-400">8 etapas</div><div class="text-xs text-slate-400">de lint a teste de carga, todas verdes</div></div><div><div class="text-2xl font-bold text-teal-400">1 → 5</div><div class="text-xs text-slate-400">Pods com autoscaling (HPA)</div></div></div>
-                <div class="flex flex-wrap gap-2 mb-5"><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">GitHub Actions</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Docker</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Kubernetes</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">FastAPI</span></div>
                 <a href="https://github.com/FabioRSJunior/devops-ci-cd-kubernetes" target="_blank" rel="noopener" class="mt-auto text-sm font-medium text-teal-400 hover:text-teal-300">Ver código e resultados →</a>
             </article>
             <article class="flex flex-col bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-teal-400 transition-colors">
-                <h4 class="text-xl font-semibold text-slate-100 mb-4">🚦 Semáforo inteligente</h4>
+                <h4 class="text-xl font-semibold text-slate-100 mb-3">📊 IA clássica na prática</h4>
+                <div class="flex flex-wrap gap-2 mb-4"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">scikit-learn</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">pandas</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Metaheurísticas</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Lógica fuzzy</span></div>
+                <p class="text-sm text-slate-400 mb-2"><span class="font-semibold text-slate-200">Problema:</span> Sete problemas concretos: rotas, decisões, triagem médica e risco de crédito.</p>
+                <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> Busca, metaheurísticas, lógica fuzzy e aprendizado supervisionado, com bases públicas e sementes fixas.</p>
+                <div class="grid grid-cols-2 gap-4 mb-5 p-4 rounded-lg bg-slate-900/60 border border-slate-700/60"><div><div class="text-2xl font-bold text-teal-400">51,7%</div><div class="text-xs text-slate-400">menor custo de inadimplência</div></div><div><div class="text-2xl font-bold text-teal-400">16,7%</div><div class="text-xs text-slate-400">rotas mais curtas</div></div></div>
+                <a href="https://github.com/FabioRSJunior/portfolio-ia-classica" target="_blank" rel="noopener" class="mt-auto text-sm font-medium text-teal-400 hover:text-teal-300">Ver código e resultados →</a>
+            </article>
+            <article class="flex flex-col bg-slate-800/50 border border-slate-700 rounded-xl p-6 hover:border-teal-400 transition-colors">
+                <h4 class="text-xl font-semibold text-slate-100 mb-3">🚦 Semáforo inteligente</h4>
+                <div class="flex flex-wrap gap-2 mb-4"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Visão computacional</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">OpenCV</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">LBPH</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Arduino</span></div>
                 <p class="text-sm text-slate-400 mb-2"><span class="font-semibold text-slate-200">Problema:</span> Ambulâncias e viaturas presas em semáforos de tempo fixo.</p>
                 <p class="text-sm text-slate-400 mb-5"><span class="font-semibold text-slate-200">Solução:</span> Duas câmeras detectam veículos (Viola-Jones), reconhecem prioritários (LBPH) e um Arduino abre o sinal.</p>
                 <div class="grid grid-cols-2 gap-4 mb-5 p-4 rounded-lg bg-slate-900/60 border border-slate-700/60"><div><div class="text-2xl font-bold text-teal-400">98,8%</div><div class="text-xs text-slate-400">de acurácia no reconhecimento</div></div><div><div class="text-2xl font-bold text-teal-400">100%</div><div class="text-xs text-slate-400">em prioritário × comum</div></div></div>
-                <div class="flex flex-wrap gap-2 mb-5"><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">OpenCV</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Python</span><span class="px-2 py-1 text-xs rounded bg-slate-700/70 text-slate-300">Arduino</span></div>
                 <a href="https://github.com/FabioRSJunior/semaforo-inteligente-visao-computacional" target="_blank" rel="noopener" class="mt-auto text-sm font-medium text-teal-400 hover:text-teal-300">Ver código e resultados →</a>
             </article>
             <a href="projetos.html" class="flex flex-col justify-center items-center text-center bg-teal-500/5 border border-dashed border-teal-500/40 rounded-xl p-6 hover:bg-teal-500/10 transition-colors">
                 <span class="text-lg font-semibold text-teal-400 mb-2">Ver todos os projetos →</span>
-                <span class="text-sm text-slate-400">Analisador de PDFs com LLM, agente LangChain com SQL e outros estudos</span>
+                <span class="text-sm text-slate-400">Mapa eleitoral com dados do TSE, analisador de PDFs com LLM, agente LangChain com SQL e outros</span>
             </a>
+        </div>
+    </section>
+
+    <section id="stack" class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto border-t border-slate-800 scroll-mt-16">
+        <h3 class="text-3xl font-bold text-slate-100 mb-10 flex items-center"><span class="bg-teal-400 w-8 h-1 mr-3 rounded-full"></span>Tecnologias</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-5">
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-400 mb-3">IA generativa e LLMs</h4>
+                <div class="flex flex-wrap gap-2"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">LLMs locais (Ollama)</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">LangChain</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Agentes</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Extração em JSON</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Prompt engineering</span></div>
+            </div>
+            <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-5">
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-400 mb-3">Machine e Deep Learning</h4>
+                <div class="flex flex-wrap gap-2"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">PyTorch</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Deep RL (TD3, DDPG, SAC)</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">scikit-learn</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Visão computacional (OpenCV)</span></div>
+            </div>
+            <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-5">
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-400 mb-3">Dados</h4>
+                <div class="flex flex-wrap gap-2"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Python</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">pandas</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">SQL / PostgreSQL</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">geopandas</span></div>
+            </div>
+            <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-5">
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-400 mb-3">Deploy e MLOps</h4>
+                <div class="flex flex-wrap gap-2"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Docker</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Kubernetes</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">GitHub Actions</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">FastAPI</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">AWS (SageMaker)</span></div>
+            </div>
+            <div class="bg-slate-800/40 border border-slate-700 rounded-xl p-5">
+                <h4 class="text-sm font-semibold uppercase tracking-wide text-slate-400 mb-3">Robótica</h4>
+                <div class="flex flex-wrap gap-2"><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">ROS 2</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Gazebo</span><span class="px-2 py-1 text-xs font-medium rounded-md bg-teal-500/10 text-teal-300 border border-teal-500/20">Arduino</span></div>
+            </div>
         </div>
     </section>
 
@@ -106,6 +131,11 @@
                 </div>
             </div>
             <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
+                <span class="inline-block px-3 py-1 bg-teal-500/10 text-teal-400 text-xs font-semibold rounded-full mb-3">Dissertação de mestrado · UFU · 2026</span>
+                <h4 class="text-lg font-bold text-slate-100 mb-2">Deep Reinforcement Learning aplicado à robótica de seguimento de linha</h4>
+                <p class="text-sm text-slate-400">Comparação entre controle clássico e agentes de aprendizado por reforço profundo, em simulação com ROS 2 e Gazebo.</p>
+            </div>
+            <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-6">
                 <span class="inline-block px-3 py-1 bg-slate-700 text-slate-300 text-xs font-semibold rounded-full mb-3">Iniciação científica · PIBIC 2018/2019 · CEFET-MG</span>
                 <h4 class="text-lg font-bold text-slate-100 mb-2">Controle de tráfego em Smart Cities com visão computacional</h4>
                 <p class="text-sm text-slate-400 mb-3">Protótipo com duas câmeras, OpenCV e Arduino que prioriza ambulâncias e viaturas no cruzamento.</p>
@@ -119,22 +149,18 @@
         <div class="space-y-12 border-l-2 border-slate-700 ml-3 pl-6 md:pl-8">
             <div class="relative"><div class="absolute w-4 h-4 bg-teal-400 rounded-full -left-[1.90rem] md:-left-[2.40rem] top-1.5 ring-4 ring-slate-900"></div>
                 <h4 class="text-xl font-bold text-slate-100">Pesquisador/Programador P&amp;D</h4>
-                <p class="text-teal-400 font-medium mb-1">Laboratório de Redes Inteligentes (LRI-UFU) | Fev 2023 - Fev 2024</p>
-                <p class="text-slate-400 mb-3">P&amp;D ANEEL nº 00393-0015/2022 e P&amp;D Petrobras ANEEL nº PD-00553-0071/2021</p>
-                <ul class="list-disc list-inside text-slate-400 space-y-2">
-                    <li>Desenvolvimento e manutenção de aplicações utilizando Python, C#, PostgreSQL, MongoDB e GIS.</li>
-                    <li>Implantação de rotinas em Docker e CI/CD com Jenkins.</li>
-                    <li>Integração de sistemas com APIs e bibliotecas de geoprocessamento.</li>
-                </ul>
+                <p class="text-teal-400 font-medium mb-1">Laboratório de Redes Inteligentes (LRI-UFU) | Fev 2024 - Out 2024</p>
+                <p class="text-slate-400 mb-3">P&amp;D ANEEL nº 00393-0015/2022</p><ul class="list-disc list-inside text-slate-400 space-y-2 mt-3"><li>Pesquisa aplicada em sistemas de energia elétrica.</li><li>Desenvolvimento e manutenção de aplicações em Python, C# e GIS.</li><li>Integração de sistemas com APIs e bibliotecas de geoprocessamento.</li></ul>
             </div>
             <div class="relative"><div class="absolute w-4 h-4 bg-slate-600 rounded-full -left-[1.90rem] md:-left-[2.40rem] top-1.5 ring-4 ring-slate-900"></div>
                 <h4 class="text-xl font-bold text-slate-100">Estagiário de Cognitive Computing (AWS)</h4>
-                <p class="text-slate-300 font-medium mb-1">UOL Compass | Mar 2023 - Set 2023</p>
-                <ul class="list-disc list-inside text-slate-400 space-y-2 mt-3">
-                    <li>Aprofundamento em AWS e modelos de Machine Learning utilizando Amazon SageMaker.</li>
-                    <li>Processamento de linguagem natural (NLP) com Amazon Comprehend, Kendra e Lex.</li>
-                    <li>Análise de imagens com Amazon Rekognition e tecnologias de voz (Polly, Alexa Skill Kit).</li>
-                </ul>
+                <p class="text-teal-400 font-medium mb-1">UOL Compass | Mar 2023 - Set 2023</p>
+                <ul class="list-disc list-inside text-slate-400 space-y-2 mt-3"><li>Modelos de Machine Learning com Amazon SageMaker.</li><li>Processamento de linguagem natural (NLP) com Amazon Comprehend, Kendra e Lex.</li><li>Análise de imagens com Amazon Rekognition e tecnologias de voz (Polly, Alexa Skill Kit).</li></ul>
+            </div>
+            <div class="relative"><div class="absolute w-4 h-4 bg-slate-600 rounded-full -left-[1.90rem] md:-left-[2.40rem] top-1.5 ring-4 ring-slate-900"></div>
+                <h4 class="text-xl font-bold text-slate-100">Programador C# .NET</h4>
+                <p class="text-teal-400 font-medium mb-1">Laboratório de Redes Inteligentes (LRI-UFU) | Fev 2023 - Fev 2024</p>
+                <p class="text-slate-400 mb-3">P&amp;D Petrobras ANEEL nº PD-00553-0071/2021</p><ul class="list-disc list-inside text-slate-400 space-y-2 mt-3"><li>Desenvolvimento e manutenção de aplicações em C# com PostgreSQL e MongoDB.</li><li>Implantação com Docker e integração contínua com Jenkins.</li><li>Novas funcionalidades, correção de bugs e otimização de desempenho.</li></ul>
             </div>
         </div>
     </section>
@@ -144,8 +170,8 @@
         <div class="space-y-12 border-l-2 border-slate-700 ml-3 pl-6 md:pl-8">
             <div class="relative"><div class="absolute w-4 h-4 bg-teal-400 rounded-full -left-[1.90rem] md:-left-[2.40rem] top-1.5 ring-4 ring-slate-900"></div>
                 <h4 class="text-xl font-bold text-slate-100">Mestrado em Engenharia Elétrica</h4>
-                <p class="text-teal-400 font-medium mb-1">Universidade Federal de Uberlândia (UFU) | 2024 - Set 2026</p>
-                <p class="text-slate-400 text-sm mt-2">Dissertação com foco em Deep Reinforcement Learning aplicado a robótica de seguimento de linha (PPG-EELT).</p>
+                <p class="text-teal-400 font-medium mb-1">Universidade Federal de Uberlândia (UFU) | 2024 - 2026 <span class="text-sm font-semibold">(Concluído)</span></p>
+                <p class="text-slate-400 text-sm mt-2">Dissertação em Deep Reinforcement Learning aplicado à robótica de seguimento de linha (PPG-EELT).</p>
             </div>
             <div class="relative"><div class="absolute w-4 h-4 bg-slate-600 rounded-full -left-[1.90rem] md:-left-[2.40rem] top-1.5 ring-4 ring-slate-900"></div>
                 <h4 class="text-xl font-bold text-slate-100">MBA em Data Science e Analytics</h4>
@@ -169,7 +195,7 @@
 
     <section id="contato" class="py-16 px-4 text-center border-t border-slate-800">
         <h3 class="text-2xl font-bold text-slate-100 mb-3">Vamos conversar?</h3>
-        <p class="text-slate-400 mb-6">Aberto a oportunidades em IA aplicada, robótica e engenharia de dados.</p>
+        <p class="text-slate-400 mb-6">Aberto a oportunidades como Engenheiro de IA: LLMs, visão computacional, aprendizado por reforço e deploy de modelos.</p>
         <a href="https://www.linkedin.com/in/fabioromerosjunior/" target="_blank" rel="noopener" class="px-6 py-3 bg-teal-500 hover:bg-teal-400 text-slate-900 font-semibold rounded-lg transition-colors">Falar pelo LinkedIn</a>
     </section>
 
