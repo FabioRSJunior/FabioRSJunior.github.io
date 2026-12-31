@@ -5,28 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meus Projetos - Fabio Romero</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {theme: {extend: {colors: {slate: {900: '#0b1220'}}}}}</script>
+    <link rel="icon" href="https://fabiorsjunior.com.br/icone.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#0b1220">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <style> body { font-family: 'Inter', sans-serif; } </style>
+    <style> body { font-family: 'Inter', sans-serif; background-image: radial-gradient(circle max(50vw, 420px) at 50% 340px, #10273a, transparent); background-repeat: no-repeat; } </style>
 </head>
 <body class="bg-slate-900 text-slate-300 antialiased selection:bg-teal-300 selection:text-slate-900">
 
-    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <div class="flex-shrink-0 font-bold text-xl text-slate-100 tracking-tight">
-                    <a href="index.html">FR<span class="text-teal-400">.</span></a>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="index.html" class="text-sm font-medium text-slate-300 hover:text-teal-400 transition-colors">Home</a>
-                    <a href="projetos.html" class="text-sm font-medium text-teal-400 transition-colors">Projetos</a>
-                </div>
+    <nav class="fixed w-full z-50 bg-slate-900/70 backdrop-blur-md">
+        <div class="max-w-5xl mx-auto px-6 lg:px-8 flex items-center justify-between h-16">
+            <a href="https://fabiorsjunior.com.br" class="font-semibold text-lg text-slate-100">Fabio Romero</a>
+            <div class="flex gap-6 text-[15px] text-slate-400">
+                <a href="index.html" class="hover:text-slate-100 transition-colors">Início</a>
+                <a href="index.html#contato" class="hover:text-slate-100 transition-colors">Contato</a>
             </div>
         </div>
     </nav>
 
-    <div class="max-w-6xl mx-auto py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto py-24 px-4 sm:px-6 lg:px-8">
         
-        <a href="index.html" class="text-teal-400 hover:text-teal-300 mb-8 inline-flex items-center font-medium transition-colors">
+        <a href="index.html" class="text-slate-400 hover:text-slate-100 mb-8 inline-flex items-center font-medium transition-colors">
             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
             Voltar para a página inicial
         </a>
@@ -40,19 +39,19 @@
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-            <div class="bg-slate-800/30 border border-slate-700 rounded-xl p-6 md:p-8 hover:border-teal-400 transition-colors flex flex-col group h-full">
-                <h4 class="text-2xl font-semibold text-slate-100 mb-3 group-hover:text-teal-400 transition-colors">
-                    🗺️ Mapa eleitoral interativo de Araxá (2026)
+            <div class="bg-slate-800/20 border border-slate-700 rounded-[14px] p-6 md:p-8 hover:border-slate-500 transition-colors flex flex-col group h-full">
+                <h4 class="text-2xl font-semibold text-slate-100 mb-3">
+                    Mapa eleitoral interativo de Araxá (2026)
                 </h4>
                 <p class="text-slate-400 mb-6 leading-relaxed flex-grow">
                     Transforma os arquivos brutos do TSE (~250 MB por estado) num mapa interativo da cidade, com uma marcação por seção eleitoral colorida pelo mais votado e a apuração completa de cada urna. Cruza a votação com a malha de bairros do IBGE (Censo 2022): 248 de 248 seções mapeadas, cerca de 15 s por mapa.
                 </p>
                 <div class="flex flex-wrap gap-2 mb-6">
-                    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-                    <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-                    <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge" alt="GeoPandas">
-                    <img src="https://img.shields.io/badge/Folium-77B829?style=for-the-badge" alt="Folium">
-                    <img src="https://img.shields.io/badge/Dados_abertos-TSE_+_IBGE-0f172a?style=for-the-badge" alt="TSE e IBGE">
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Python</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">pandas</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">GeoPandas</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Folium</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Dados abertos (TSE e IBGE)</span>
                 </div>
                 <div class="flex space-x-4 mt-auto">
                     <a href="https://github.com/FabioRSJunior/mapa-eleitoral-araxa" target="_blank" class="text-sm font-medium text-teal-400 hover:text-teal-300 flex items-center">Visualizar Código no GitHub →</a>
@@ -60,20 +59,20 @@
             </div>
 
             
-            <div class="bg-slate-800/30 border border-slate-700 rounded-xl p-6 md:p-8 hover:border-teal-400 transition-colors flex flex-col group h-full">
-                <h4 class="text-2xl font-semibold text-slate-100 mb-3 group-hover:text-teal-400 transition-colors">
-                    🔹 Analisador Inteligente de PDFs com LLM
+            <div class="bg-slate-800/20 border border-slate-700 rounded-[14px] p-6 md:p-8 hover:border-slate-500 transition-colors flex flex-col group h-full">
+                <h4 class="text-2xl font-semibold text-slate-100 mb-3">
+                    Analisador Inteligente de PDFs com LLM
                 </h4>
                 <p class="text-slate-400 mb-6 leading-relaxed flex-grow">
                     Automação de análise documental com IA generativa. Desenvolvimento de aplicação web capaz de processar múltiplos PDFs utilizando LLMs locais (Ollama) ou em nuvem (Groq), com pipeline completo de extração de texto, chunking, geração de JSON estruturado via engenharia de prompts e persistência em SQLite.
                 </p>
                 <div class="flex flex-wrap gap-2 mb-6">
-                    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-                    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-                    <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-                    <img src="https://img.shields.io/badge/LLM-Generative_AI-blue?style=for-the-badge" alt="LLM">
-                    <img src="https://img.shields.io/badge/Ollama-Local_Model-black?style=for-the-badge" alt="Ollama">
-                    <img src="https://img.shields.io/badge/Groq-Cloud_Inference-orange?style=for-the-badge" alt="Groq">
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Python</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Flask</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">SQLite</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">IA generativa</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Ollama</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Groq</span>
                 </div>
                 <div class="flex space-x-4 mt-auto">
                     <a href="https://github.com/FabioRSJunior/Estudo_llms/tree/main/Projeto%2002%20-%20Sistema%20Groq%20Ollm" target="_blank" class="text-sm font-medium text-teal-400 hover:text-teal-300 flex items-center">
@@ -84,17 +83,17 @@
             </div>
 
 
-            <div class="bg-slate-800/30 border border-slate-700 rounded-xl p-6 md:p-8 hover:border-teal-400 transition-colors flex flex-col group h-full">
-                <h4 class="text-2xl font-semibold text-slate-100 mb-3 group-hover:text-teal-400 transition-colors">
-                    📌 Agente LangChain Offline com SQLite
+            <div class="bg-slate-800/20 border border-slate-700 rounded-[14px] p-6 md:p-8 hover:border-slate-500 transition-colors flex flex-col group h-full">
+                <h4 class="text-2xl font-semibold text-slate-100 mb-3">
+                    Agente LangChain Offline com SQLite
                 </h4>
                 <p class="text-slate-400 mb-6 leading-relaxed flex-grow">
                     Projeto de validação de um agente construído com LangChain rodando totalmente offline. O sistema interpreta perguntas em linguagem natural, gera automaticamente a consulta SQL correspondente, executa a query no banco SQLite e retorna a resposta. Explora arquitetura de agentes, integração LLM + banco de dados e orquestração dinâmica de ferramentas.
                 </p>
                 <div class="flex flex-wrap gap-2 mb-6">
-                    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-                    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-                    <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Python</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">LangChain</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">SQLite</span>
                 </div>
                 <div class="flex space-x-4 mt-auto">
                     <a href="https://github.com/FabioRSJunior/Estudo_llms/tree/main/Projeto%2003%20-%20introdu%C3%A7%C3%A3o%20a%20Agentes" target="_blank" class="text-sm font-medium text-teal-400 hover:text-teal-300 flex items-center">
@@ -105,19 +104,19 @@
             </div>
 
 
-            <div class="bg-slate-800/30 border border-slate-700 rounded-xl p-6 md:p-8 hover:border-teal-400 transition-colors flex flex-col group h-full">
-                <h4 class="text-2xl font-semibold text-slate-100 mb-3 group-hover:text-teal-400 transition-colors">
-                    🤖 DRL for Mobile Robot Line Following
+            <div class="bg-slate-800/20 border border-slate-700 rounded-[14px] p-6 md:p-8 hover:border-slate-500 transition-colors flex flex-col group h-full">
+                <h4 class="text-2xl font-semibold text-slate-100 mb-3">
+                    DRL for Mobile Robot Line Following
                 </h4>
                 <p class="text-slate-400 mb-6 leading-relaxed flex-grow">
                     Projeto focado no controle de robôs móveis utilizando Aprendizado por Reforço Profundo (DRL). Conduzido em um pipeline com ROS 2 e Gazebo, utiliza visão computacional para aplicar ações de controle em tempo real. Implementa e compara algoritmos avançados como DDPG, A2C, SAC e MBRL.
                 </p>
                 <div class="flex flex-wrap gap-2 mb-6">
-                    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-                    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-                    <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2">
-                    <img src="https://img.shields.io/badge/Gazebo-4A90E2?style=for-the-badge" alt="Gazebo">
-                    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Python</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">PyTorch</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">ROS 2</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Gazebo</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">VS Code</span>
                 </div>
                 <div class="flex space-x-4 mt-auto">
                     <a href="https://fabiorsjunior.github.io/MERDER/" target="_blank" rel="noopener" class="text-sm font-medium text-teal-400 hover:text-teal-300 flex items-center">Ver o robô ao vivo →</a>
@@ -128,18 +127,18 @@
                 </div>
             </div>
 
-            <div class="bg-slate-800/30 border border-slate-700 rounded-xl p-6 md:p-8 hover:border-teal-400 transition-colors flex flex-col group h-full md:col-span-2">
-                <h4 class="text-2xl font-semibold text-slate-100 mb-3 group-hover:text-teal-400 transition-colors">
-                    🚦 Controle de Tráfego em Smart Cities (PIBIC)
+            <div class="bg-slate-800/20 border border-slate-700 rounded-[14px] p-6 md:p-8 hover:border-slate-500 transition-colors flex flex-col group h-full md:col-span-2">
+                <h4 class="text-2xl font-semibold text-slate-100 mb-3">
+                    Controle de Tráfego em Smart Cities (PIBIC)
                 </h4>
-                <p class="text-slate-400 mb-6 leading-relaxed flex-grow max-w-4xl">
+                <p class="text-slate-400 mb-6 leading-relaxed flex-grow max-w-3xl">
                     Pesquisa de iniciação científica (CEFET-MG, 2018) voltada à otimização do fluxo de veículos e redução de emissões de poluentes. Utiliza métodos de visão computacional (Viola-Jones e LBPH) aplicados a um hardware prototipado para controlar cruzamentos de semáforos em tempo real, diminuindo os tempos de espera e garantindo o reconhecimento de veículos com prioridade.
                 </p>
                 <div class="flex flex-wrap gap-2 mb-6">
-                    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-                    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
-                    <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-                    <img src="https://img.shields.io/badge/Computer_Vision-black?style=for-the-badge" alt="Computer Vision">
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Python</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">OpenCV</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Arduino</span>
+                    <span class="px-2.5 py-1 text-xs rounded-md text-slate-400 border border-slate-700/70">Visão computacional</span>
                 </div>
                 <div class="flex space-x-4 mt-auto">
                     <a href="https://github.com/FabioRSJunior/semaforo-inteligente-visao-computacional" target="_blank" class="text-sm font-medium text-teal-400 hover:text-teal-300 flex items-center">
@@ -153,7 +152,7 @@
     </div>
 
     <footer class="py-8 text-center text-slate-500 border-t border-slate-800 mt-10">
-        <p>© 2026 Fabio Romero. Desenvolvido para a Web.</p>
+        <p>© 2026 Fabio Romero. </p>
     </footer>
 
 </body>
